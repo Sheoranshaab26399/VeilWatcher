@@ -103,7 +103,7 @@ end-to-end once. It only needs the standard library. In the output:
 - `[PASS]` / `[FAIL]` — correctness. Any FAIL means there is a bug in the code.
 - `[WARN]` — a tuning result (thresholds shift with traffic), not a bug.
 
-**Run this first after every code change.**
+**Run this first after every code change..**
 
 ### Mode 1 — sim (use this for the demo)
 
