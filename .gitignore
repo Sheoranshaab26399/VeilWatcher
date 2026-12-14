@@ -1,0 +1,26 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Runtime state & logs (generated during execution)
+data/veilwatcher.db
+data/veilwatcher.db-*
+data/baseline.json
+*.log
+
+# Local deliverables & non-code reference files
+END_SEMESTER_FINAL_DELIVERABLES/
+*.xlsx
+*.docx
+*.pdf
+*.pptx
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
